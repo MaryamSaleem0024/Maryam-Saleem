@@ -17,7 +17,7 @@
 ---
 
 ### 🚀 Featured Projects
-Check my pinned repositories below 👇  
+Check my pinned repositories   
 They include real-world applications used by clients and organizations.
 
 ---
